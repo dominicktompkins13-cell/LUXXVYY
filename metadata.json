@@ -1,0 +1,6 @@
+{
+  "name": "Friday Night Funkin' Central",
+  "description": "Official style Friday Night Funkin' hub featuring playable rhythm engine, custom mod & game library, chart editor, sound test, and game creator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
